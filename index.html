@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="25" fill="#2B414F"/>
+                        <circle cx="13" cy="10" r="1.5" fill="#C6B98B"/>
+                        <circle cx="21" cy="10" r="1.5" fill="#C6B98B"/>
+                        <circle cx="29" cy="10" r="1.5" fill="#C6B98B"/>
+                        <rect x="11" y="13" width="10" height="2" rx="1" fill="#C6B98B"/>
+                        <rect x="11" y="16" width="10" height="16" rx="1" fill="none" stroke="#C6B98B" stroke-width="2"/>
+                        <rect x="27" y="13" width="10" height="2" rx="1" fill="#C6B98B"/>
+                        <rect x="27" y="16" width="10" height="16" rx="1" fill="none" stroke="#C6B98B" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <div class="logo-title">THE</div>
+                    <div class="logo-subtitle">LEADERSHIP</div>
+                    <div class="logo-subtitle">THREAD</div>
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="user-info">
+                <div class="user-avatar">
+                    <img src="data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='24' r='24' fill='%23E8E8E8'/%3E%3Ccircle cx='24' cy='18' r='7' fill='%23999999'/%3E%3Cpath d='M8 40C8 32 15 26 24 26C33 26 40 32 40 40' fill='%23999999'/%3E%3C/svg%3E" alt="User Avatar">
+                </div>
+                <span class="user-name">Dr. John Doe</span>
+                <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1L6 6L11 1" stroke="#2B414F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div class="dental-badge">
+                <div class="badge-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="16" fill="#2B414F"/>
+                        <path d="M12 10C12 10 13 8 16 8C19 8 20 10 20 10C20 10 21 14 21 18C21 20 19 24 16 24C13 24 11 20 11 18C11 14 12 10 12 10Z" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+                        <circle cx="16" cy="6" r="1" fill="#C6B98B"/>
+                    </svg>
+                </div>
+                <span class="badge-text">DENTAL ODYSSEY</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="form-container">
+            <h2 class="form-title">Create Your Profile</h2>
+
+            <form class="profile-form">
+                <div class="form-section">
+                    <h3 class="section-header">Your Name</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName" class="form-label">First Name</label>
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                class="form-input"
+                                placeholder="First Name"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName" class="form-label">Last Name</label>
+                            <input
+                                type="text"
+                                id="lastName"
+                                name="lastName"
+                                class="form-input"
+                                placeholder="Last Name"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="section-header">Contact Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-input"
+                                placeholder="Email"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="mobile" class="form-label">Mobile Number</label>
+                            <input
+                                type="tel"
+                                id="mobile"
+                                name="mobile"
+                                class="form-input"
+                                placeholder="Mobile No"
+                                required
+                                aria-required="true"
+                                pattern="[0-9+\-\s()]+"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="section-header">Select Primary Role:</h3>
+                    <div class="role-label-row">
+                        <span class="role-label">Role</span>
+                        <span class="role-label">Specialty Type</span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="role-toggle" class="form-label">Role</label>
+                            <div class="custom-select" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+                                <input type="checkbox" id="role-toggle" class="select-toggle" aria-hidden="true">
+                                <label for="role-toggle" class="select-trigger" tabindex="0">
+                                    <span class="select-value">Specialist (Partner)</span>
+                                    <span class="select-arrow" aria-hidden="true"></span>
+                                </label>
+                                <div class="select-options" role="listbox">
+                                    <div class="option-group">
+                                        <div class="option-group-header">Specialist</div>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="owner" required><span>Owner</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="partner" checked required><span>Partner</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="associate" required><span>Associate</span></label>
+                                    </div>
+                                    <div class="option-group">
+                                        <div class="option-group-header">Others</div>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="hygienist" required><span>Hygienist</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="practice-success-director" required><span>Practice Success Director</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="strategic-growth-partner" required><span>Strategic Growth Partner</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="treatment-consultant" required><span>Treatment Consultant</span></label>
+                                        <label class="option-item" role="option"><input type="radio" name="role" value="custom-role" required><span>Custom Role</span></label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="specialty-toggle" class="form-label">Specialty Type</label>
+                            <div class="custom-select" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+                                <input type="checkbox" id="specialty-toggle" class="select-toggle" aria-hidden="true">
+                                <label for="specialty-toggle" class="select-trigger" tabindex="0">
+                                    <span class="select-value">Select</span>
+                                    <span class="select-arrow" aria-hidden="true"></span>
+                                </label>
+                                <div class="select-options" role="listbox">
+                                    <label class="option-item" role="option"><input type="radio" name="specialty" value="periodontist" required><span>Periodontist</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="specialty" value="endodontist" required><span>Endodontist</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="specialty" value="oral-surgeon" required><span>Oral Surgeon</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="specialty" value="prosthodontist" required><span>Prosthodontist</span></label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="producer" name="producer" class="form-checkbox">
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">Is this user a producer?</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="section-header">Select Location</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="location1-toggle" class="form-label">Country</label>
+                            <div class="custom-select" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+                                <input type="checkbox" id="location1-toggle" class="select-toggle" aria-hidden="true">
+                                <label for="location1-toggle" class="select-trigger" tabindex="0">
+                                    <span class="select-value">Select</span>
+                                    <span class="select-arrow" aria-hidden="true"></span>
+                                </label>
+                                <div class="select-options" role="listbox">
+                                    <label class="option-item" role="option"><input type="radio" name="location1" value="usa" required><span>United States</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location1" value="uk" required><span>United Kingdom</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location1" value="canada" required><span>Canada</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location1" value="india" required><span>India</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="location2-toggle" class="form-label">City</label>
+                            <div class="custom-select" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+                                <input type="checkbox" id="location2-toggle" class="select-toggle" aria-hidden="true">
+                                <label for="location2-toggle" class="select-trigger" tabindex="0">
+                                    <span class="select-value">Select</span>
+                                    <span class="select-arrow" aria-hidden="true"></span>
+                                </label>
+                                <div class="select-options" role="listbox">
+                                    <label class="option-item" role="option"><input type="radio" name="location2" value="newyork" required><span>New York</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location2" value="london" required><span>London</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location2" value="toronto" required><span>Toronto</span></label>
+                                    <label class="option-item" role="option"><input type="radio" name="location2" value="mumbai" required><span>Mumbai</span></label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-cancel">Cancel</button>
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
+
